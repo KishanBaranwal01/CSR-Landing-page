@@ -232,11 +232,11 @@ export default function Home() {
 
           <p>
             From understanding community needs to implementing meaningful
-            initiatives, let's create a CSR project that makes a difference.
+            initiatives, lets create a CSR project that makes a difference.
           </p>
 
           <a href="#contact" className="button button-light">
-            Let's Discuss Your Project <span>→</span>
+            Lets Discuss Your Project <span>→</span>
           </a>
         </div>
       </section>
@@ -278,13 +278,13 @@ export default function Home() {
 
           {/* Right Column */}
           <div className="contact-right">
-            <span className="contact-card-label">LET'S CREATE CHANGE</span>
+            <span className="contact-card-label">LETS CREATE CHANGE</span>
 
             <h3>Make your CSR investment count.</h3>
 
             <p className="contact-card-description">
               From planning and implementation to monitoring and impact
-              reporting, let's work together for stronger communities.
+              reporting, lets work together for stronger communities.
             </p>
 
             <div className="contact-features">
@@ -323,9 +323,7 @@ export default function Home() {
         </div>
 
         <div className="footer-bottom">
-          <p>
-  © 2026 Wishes &amp; Blessings. All rights reserved.
-</p>
+          <p>© 2026 Wishes &amp; Blessings. All rights reserved.</p>
 
           <a
             href="https://wishesandblessings.net/"
