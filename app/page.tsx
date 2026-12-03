@@ -1,4 +1,3 @@
-
 const impactStats = [
   { value: "11+", label: "Years of Impact" },
   { value: "20+", label: "Centres Across India" },
@@ -77,10 +76,18 @@ export default function Home() {
         </a>
 
         <nav className="nav-links">
-          <a href="#about" className="nav-link">About</a>
-          <a href="#focus" className="nav-link">CSR Focus Areas</a>
-          <a href="#impact" className="nav-link">Our Impact</a>
-          <a href="#contact" className="nav-cta">Partner With Us</a>
+          <a href="#about" className="nav-link">
+            About
+          </a>
+          <a href="#focus" className="nav-link">
+            CSR Focus Areas
+          </a>
+          <a href="#impact" className="nav-link">
+            Our Impact
+          </a>
+          <a href="#contact" className="nav-cta">
+            Partner With Us
+          </a>
         </nav>
       </header>
 
@@ -92,8 +99,8 @@ export default function Home() {
           <h1>Impact That Matters. Partnerships That Last.</h1>
 
           <p className="hero-description">
-            Partner with Wishes and Blessings to create sustainable,
-            transparent and scalable social impact across India.
+            Partner with Wishes and Blessings to create sustainable, transparent
+            and scalable social impact across India.
           </p>
 
           <div className="hero-actions">
@@ -144,15 +151,15 @@ export default function Home() {
 
         <div className="about-copy">
           <p>
-            Founded in 2014 by Dr. Geetanjali Chopra, Wishes and Blessings is
-            a registered NGO working in education, nutrition, elderly care,
-            skill development and emergency relief.
+            Founded in 2014 by Dr. Geetanjali Chopra, Wishes and Blessings is a
+            registered NGO working in education, nutrition, elderly care, skill
+            development and emergency relief.
           </p>
 
           <p>
-            With its headquarters in New Delhi and programmes across India,
-            the organisation works with communities, donors and corporate
-            partners to create opportunities and support people in need.
+            With its headquarters in New Delhi and programmes across India, the
+            organisation works with communities, donors and corporate partners
+            to create opportunities and support people in need.
           </p>
 
           <div className="trust-points">
@@ -197,8 +204,8 @@ export default function Home() {
           <h2>Clear reporting. Responsible use of resources.</h2>
 
           <p>
-            We work with corporate partners to plan initiatives, track
-            progress and share information about the work being carried out.
+            We work with corporate partners to plan initiatives, track progress
+            and share information about the work being carried out.
           </p>
 
           <a href="#contact" className="text-link">
@@ -237,12 +244,9 @@ export default function Home() {
       {/* Contact */}
       <section id="contact" className="contact-section">
         <div className="contact-container">
-
           {/* Left Column */}
           <div className="contact-left">
-            <span className="contact-tag">
-              CORPORATE CSR PARTNERSHIPS
-            </span>
+            <span className="contact-tag">CORPORATE CSR PARTNERSHIPS</span>
 
             <h2>
               Turn Your CSR Vision
@@ -250,10 +254,10 @@ export default function Home() {
             </h2>
 
             <p className="contact-description">
-              Looking for a trusted CSR implementation partner in India?
-              Partner with Wishes and Blessings to create measurable social
-              impact through education, nutrition, elderly care, skill
-              development and emergency relief.
+              Looking for a trusted CSR implementation partner in India? Partner
+              with Wishes and Blessings to create measurable social impact
+              through education, nutrition, elderly care, skill development and
+              emergency relief.
             </p>
 
             <div className="contact-actions">
@@ -274,23 +278,19 @@ export default function Home() {
 
           {/* Right Column */}
           <div className="contact-right">
-            <span className="contact-card-label">
-              LET'S CREATE CHANGE
-            </span>
+            <span className="contact-card-label">LET'S CREATE CHANGE</span>
 
             <h3>Make your CSR investment count.</h3>
 
             <p className="contact-card-description">
-              From planning and implementation to monitoring and
-              impact reporting, let's work together for stronger communities.
+              From planning and implementation to monitoring and impact
+              reporting, let's work together for stronger communities.
             </p>
 
             <div className="contact-features">
               {contactFeatures.map((feature) => (
                 <div className="contact-feature" key={feature.number}>
-                  <span className="feature-number">
-                    {feature.number}
-                  </span>
+                  <span className="feature-number">{feature.number}</span>
 
                   <div>
                     <strong>{feature.title}</strong>
@@ -300,7 +300,6 @@ export default function Home() {
               ))}
             </div>
           </div>
-
         </div>
       </section>
 
@@ -312,9 +311,7 @@ export default function Home() {
               Wishes <span>&amp; Blessings</span>
             </a>
 
-            <p>
-              Impact That Matters. Partnerships That Last.
-            </p>
+            <p>Impact That Matters. Partnerships That Last.</p>
           </div>
 
           <div className="footer-links">
@@ -326,13 +323,17 @@ export default function Home() {
         </div>
 
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Wishes &amp; Blessings. All rights reserved.</p>
+          <p>
+            © {new Date().getFullYear()} Wishes &amp; Blessings. All rights
+            reserved.
+          </p>
+
           <a
             href="https://wishesandblessings.net/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
-            Official Website ↗
+            Official Website
           </a>
         </div>
       </footer>
