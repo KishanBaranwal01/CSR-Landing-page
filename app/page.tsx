@@ -324,9 +324,8 @@ export default function Home() {
 
         <div className="footer-bottom">
           <p>
-            © {new Date().getFullYear()} Wishes &amp; Blessings. All rights
-            reserved.
-          </p>
+  © 2026 Wishes &amp; Blessings. All rights reserved.
+</p>
 
           <a
             href="https://wishesandblessings.net/"
